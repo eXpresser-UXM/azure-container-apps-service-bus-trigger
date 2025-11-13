@@ -127,3 +127,6 @@ Key points are as follows.
   }
   ```
 
+## See also
+
+[Azure Container Apps Jobs を使ってコンテナバッチを超安価で構築する - Qiita (Japanese)](https://qiita.com/eXpresser/items/d35ac690ba9e02b44d05)

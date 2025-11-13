@@ -125,3 +125,7 @@ Azure クラウドネイティブかつ、低コスト（ほぼ実行時のみ�
     // Omit
   }
   ```
+
+## 参考記事
+
+[Azure Container Apps Jobs を使ってコンテナバッチを超安価で構築する - Qiita](https://qiita.com/eXpresser/items/d35ac690ba9e02b44d05)
